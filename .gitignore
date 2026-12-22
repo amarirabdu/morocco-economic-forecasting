@@ -1,0 +1,44 @@
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environment
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Raw datasets
+# =========================
+data/raw/*
+!data/raw/.gitkeep
+
+# =========================
+# Temporary and log files
+# =========================
+*.log
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE settings
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
